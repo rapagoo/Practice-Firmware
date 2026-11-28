@@ -1,3 +1,16 @@
 build
 mx.scratch
 !.settings
+# 빌드 산출물·개인 IDE 설정
+Debug/
+Release/
+*.o
+*.d
+*.su
+*.cyclo
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+*.launch
